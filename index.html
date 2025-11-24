@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="image">Hover over an image below to display here.</div>
+
+    <img class="preview" src="images/house.jpg" alt="house" onmouseover="upDate(this)" onmouseout="undo()">
+    <img class="preview" src="images/rose.jpg" alt="rose" onmouseover="upDate(this)" onmouseout="undo()">
+    <img class="preview" src="images/emoji.jpg" alt="emoji" onmouseover="upDate(this)" onmouseout="undo()">
+
+    <script src="script.js"></script>
+</body>
+
